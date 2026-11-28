@@ -62,8 +62,6 @@ O workflow em `.github/workflows/validar.yml` compila e valida em Windows e Linu
 
 - `exemplos/`: um projeto por tema, com código, explicação e saída esperada.
 - `validacao/`: executor das demonstrações e verificações.
-- `docs/ORIGEM-DOS-EXEMPLOS.md`: o que foi recuperado dos materiais e o que foi adaptado ou completado.
-- `docs/PUBLICAR-NO-GITHUB.md`: passos para criar e enviar o repositório.
 
 Não há imagens, vídeos ou arquivos de publicação nesta solução; o foco é o código executável que acompanha a série.
 
