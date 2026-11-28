@@ -1,0 +1,2 @@
+Pilha (LIFO): Livro laranja
+Fila (FIFO): Ana

@@ -1,0 +1,3 @@
+A, B, D
+Grau de C: 3
+A e E têm ligação direta? False

@@ -1,0 +1,106 @@
+[
+  {
+    "numero": 1,
+    "nome": "ArraysMatrizes",
+    "titulo": "Arrays e matrizes",
+    "projeto": "exemplos/01-ArraysMatrizes/ArraysMatrizes.csproj",
+    "saida": "exemplos/01-ArraysMatrizes/SaidaEsperada.txt",
+    "origem": "Exemplo novo de apoio ao tema. Não foi encontrado um arquivo C# original no pacote local desse episódio."
+  },
+  {
+    "numero": 2,
+    "nome": "Listas",
+    "titulo": "List<T> e LinkedList<T>",
+    "projeto": "exemplos/02-Listas/Listas.csproj",
+    "saida": "exemplos/02-Listas/SaidaEsperada.txt",
+    "origem": "Exemplo novo de apoio. A série menciona listas, List<T> e LinkedList<T>; não foi encontrado código-fonte original desse tema."
+  },
+  {
+    "numero": 3,
+    "nome": "PilhasFilas",
+    "titulo": "Pilhas e filas",
+    "projeto": "exemplos/03-PilhasFilas/PilhasFilas.csproj",
+    "saida": "exemplos/03-PilhasFilas/SaidaEsperada.txt",
+    "origem": "Exemplo adaptado das ilustrações de livros empilhados e fila de atendimento. Nomes da fila foram criados para esta demonstração."
+  },
+  {
+    "numero": 4,
+    "nome": "Dicionarios",
+    "titulo": "Dicionários",
+    "projeto": "exemplos/04-Dicionarios/Dicionarios.csproj",
+    "saida": "exemplos/04-Dicionarios/SaidaEsperada.txt",
+    "origem": "Adaptado da capa e da descrição do episódio: placa ABC1D23 associada a Hatch azul. O código completo foi escrito para o repositório."
+  },
+  {
+    "numero": 5,
+    "nome": "Conjuntos",
+    "titulo": "Conjuntos",
+    "projeto": "exemplos/05-Conjuntos/Conjuntos.csproj",
+    "saida": "exemplos/05-Conjuntos/SaidaEsperada.txt",
+    "origem": "Exemplo novo de apoio ao episódio de conjuntos; os valores foram escolhidos para tornar união e interseção visíveis."
+  },
+  {
+    "numero": 6,
+    "nome": "ColecoesOrdenadas",
+    "titulo": "Coleções ordenadas",
+    "projeto": "exemplos/06-ColecoesOrdenadas/ColecoesOrdenadas.csproj",
+    "saida": "exemplos/06-ColecoesOrdenadas/SaidaEsperada.txt",
+    "origem": "Exemplo novo equivalente aos tipos citados no pacote de coleções ordenadas. Não foi encontrado .cs original no ZIP local desse tema."
+  },
+  {
+    "numero": 7,
+    "nome": "Arvores",
+    "titulo": "Introdução a árvores",
+    "projeto": "exemplos/07-Arvores/Arvores.csproj",
+    "saida": "exemplos/07-Arvores/SaidaEsperada.txt",
+    "origem": "Código original recuperado de Exemplo_Arvore.cs no pacote local de árvores; acrescida verificação executável."
+  },
+  {
+    "numero": 8,
+    "nome": "Percursos",
+    "titulo": "Árvores binárias e percursos",
+    "projeto": "exemplos/08-Percursos/Percursos.csproj",
+    "saida": "exemplos/08-Percursos/SaidaEsperada.txt",
+    "origem": "Código original de Exemplo_Percursos.cs; mantidos a árvore e os quatro percursos. Acrescidos testes para árvore vazia e saídas canônicas."
+  },
+  {
+    "numero": 9,
+    "nome": "BST",
+    "titulo": "Árvore binária de busca",
+    "projeto": "exemplos/09-BST/BST.csproj",
+    "saida": "exemplos/09-BST/SaidaEsperada.txt",
+    "origem": "Código original de Exemplo_BST.cs; acrescidos testes. Mesma inserção 50, 30, 70, 60, 80, 65."
+  },
+  {
+    "numero": 10,
+    "nome": "RemocaoBST",
+    "titulo": "Remoção em BST",
+    "projeto": "exemplos/10-RemocaoBST/RemocaoBST.csproj",
+    "saida": "exemplos/10-RemocaoBST/SaidaEsperada.txt",
+    "origem": "Código original de Exemplo_Remocao_BST.cs. Mesma sequência de remoção 30, 60 e 70; testes adicionais para raiz, vazio e operações intercaladas."
+  },
+  {
+    "numero": 11,
+    "nome": "AVL",
+    "titulo": "Árvores AVL",
+    "projeto": "exemplos/11-AVL/AVL.csproj",
+    "saida": "exemplos/11-AVL/SaidaEsperada.txt",
+    "origem": "Implementação nova que completa os trechos do carrossel AVL: inserção, busca e quatro casos de rotação. Não é apresentada como um arquivo completo recuperado da entrega anterior."
+  },
+  {
+    "numero": 12,
+    "nome": "HeapPrioridade",
+    "titulo": "Heap e fila de prioridade",
+    "projeto": "exemplos/12-HeapPrioridade/HeapPrioridade.csproj",
+    "saida": "exemplos/12-HeapPrioridade/SaidaEsperada.txt",
+    "origem": "Código original validado de Heap e Fila de Prioridade/Codigo/Exemplo.cs, retargetado para .NET 10."
+  },
+  {
+    "numero": 13,
+    "nome": "Grafos",
+    "titulo": "Introdução a grafos",
+    "projeto": "exemplos/13-Grafos/Grafos.csproj",
+    "saida": "exemplos/13-Grafos/SaidaEsperada.txt",
+    "origem": "Código original validado de Introducao a Grafos/Codigo/Exemplo.cs, retargetado para .NET 10."
+  }
+]

@@ -1,0 +1,7 @@
+Próxima: Corrigir falha (p=1)
+1: Corrigir falha
+2: Revisar código
+3: Responder e-mail
+4: Executar testes
+5: Atualizar docs
+7: Organizar arquivos

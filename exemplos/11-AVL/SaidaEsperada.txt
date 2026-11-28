@@ -1,0 +1,4 @@
+LL: raiz=20; em ordem=10, 20, 30
+RR: raiz=20; em ordem=10, 20, 30
+LR: raiz=20; em ordem=10, 20, 30
+RL: raiz=20; em ordem=10, 20, 30

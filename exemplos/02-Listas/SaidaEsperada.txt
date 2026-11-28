@@ -1,0 +1,2 @@
+List: 10, 15, 30
+LinkedList: Entrada -> Meio -> Saída

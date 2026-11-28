@@ -1,0 +1,4 @@
+Pré-ordem: A → B → D → E → C → F
+Em ordem: D → B → E → A → C → F
+Pós-ordem: D → E → B → F → C → A
+Por níveis: A → B → C → D → E → F

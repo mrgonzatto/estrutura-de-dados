@@ -1,0 +1,21 @@
+name: Validar exemplos
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  exemplos:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: '10.0.x'
+      - name: Compilar
+        run: dotnet build EstruturaDeDados.sln --configuration Release
+      - name: Executar demonstrações e verificações
+        run: dotnet run --project validacao/Validacao.csproj --configuration Release --no-build -- Release

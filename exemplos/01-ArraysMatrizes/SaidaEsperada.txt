@@ -1,0 +1,4 @@
+Vetor: 10, 20, 30
+Índice 1: 20
+Matriz: 2 x 3
+Posição [1,2]: 6
