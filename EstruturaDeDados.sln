@@ -1,7 +1,7 @@
-Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.0.31903.59
-MinimumVisualStudioVersion = 10.0.40219.1
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.12.12405.243
+MinimumVisualStudioVersion = 18.0.0.0
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArraysMatrizes", "exemplos\01-ArraysMatrizes\ArraysMatrizes.csproj", "{F57CEA19-3AC9-5B99-B1FD-9D741DDC09B9}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Listas", "exemplos\02-Listas\Listas.csproj", "{B98F0F81-30D7-5751-8F1D-06B95213308F}"
