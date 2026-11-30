@@ -40,6 +40,7 @@ Para abrir no Visual Studio, selecione um projeto de exemplo como projeto de ini
 | 11 | [Árvores AVL](exemplos/11-AVL/README.md) |
 | 12 | [Heap e fila de prioridade](exemplos/12-HeapPrioridade/README.md) |
 | 13 | [Introdução a grafos](exemplos/13-Grafos/README.md) |
+| 14 | [Representação de grafos](exemplos/14-RepresentacaoGrafos/README.md) |
 
 ## Conferir todos os exemplos
 
@@ -67,8 +68,12 @@ Não há imagens, vídeos ou arquivos de publicação nesta solução; o foco é
 
 ## Próximos episódios
 
-Representações de grafos, BFS, DFS, busca e ordenação serão adicionados conforme forem produzidos e validados. Esses algoritmos ainda não fazem parte do catálogo.
+BFS, DFS, busca e ordenação serão adicionados conforme forem produzidos e validados. Esses algoritmos ainda não fazem parte do catálogo.
 
 ## Acompanhe
 
 [Instagram @mr.gonzatto](https://www.instagram.com/mr.gonzatto/).
+
+## Repositório da série
+
+https://github.com/mrgonzatto/estrutura-de-dados

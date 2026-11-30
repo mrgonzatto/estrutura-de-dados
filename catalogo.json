@@ -102,5 +102,13 @@
     "projeto": "exemplos/13-Grafos/Grafos.csproj",
     "saida": "exemplos/13-Grafos/SaidaEsperada.txt",
     "origem": "Código original validado de Introducao a Grafos/Codigo/Exemplo.cs, retargetado para .NET 10."
+  },
+  {
+    "numero": 14,
+    "nome": "RepresentacaoGrafos",
+    "titulo": "Representação de grafos",
+    "projeto": "exemplos/14-RepresentacaoGrafos/RepresentacaoGrafos.csproj",
+    "saida": "exemplos/14-RepresentacaoGrafos/SaidaEsperada.txt",
+    "origem": "Exemplo novo do episódio Representação de grafos: lista e matriz do mesmo grafo A–E, com verificação das 25 células e equivalência entre representações."
   }
 ]

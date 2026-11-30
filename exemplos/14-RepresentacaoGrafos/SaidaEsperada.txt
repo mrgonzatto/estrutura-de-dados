@@ -1,0 +1,19 @@
+Lista de adjacência:
+A: B, C
+B: A, C
+C: A, B, D
+D: C, E
+E: D
+Matriz de adjacência (1 = aresta; 0 = ausência):
+  A B C D E
+A 0 1 1 0 0
+B 1 0 1 0 0
+C 1 1 0 1 0
+D 0 0 1 0 1
+E 0 0 0 1 0
+C na lista: A, B, D
+C na matriz: A, B, D
+A-E na lista? False
+A-E na matriz? False
+Entradas das listas: 10
+Células da matriz: 25
