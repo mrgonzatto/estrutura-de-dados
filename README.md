@@ -41,6 +41,7 @@ Para abrir no Visual Studio, selecione um projeto de exemplo como projeto de ini
 | 12 | [Heap e fila de prioridade](exemplos/12-HeapPrioridade/README.md) |
 | 13 | [Introdução a grafos](exemplos/13-Grafos/README.md) |
 | 14 | [Representação de grafos](exemplos/14-RepresentacaoGrafos/README.md) |
+| 15 | [Busca em largura (BFS)](exemplos/15-BuscaLargura/README.md) |
 
 ## Conferir todos os exemplos
 
@@ -68,7 +69,7 @@ Não há imagens, vídeos ou arquivos de publicação nesta solução; o foco é
 
 ## Próximos episódios
 
-BFS, DFS, busca e ordenação serão adicionados conforme forem produzidos e validados. Esses algoritmos ainda não fazem parte do catálogo.
+DFS, busca e ordenação serão adicionados conforme forem produzidos e validados. Esses algoritmos ainda não fazem parte do catálogo.
 
 ## Acompanhe
 

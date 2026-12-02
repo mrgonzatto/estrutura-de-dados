@@ -1,0 +1,5 @@
+Busca em largura (BFS), partindo de A
+Ordem: A -> B -> C -> D -> E
+Distâncias: A=0, B=1, C=1, D=2, E=3
+Caminho de A até E: A -> C -> D -> E
+Quantidade de arestas: 3
