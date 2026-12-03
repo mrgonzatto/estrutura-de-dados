@@ -118,5 +118,13 @@
     "projeto": "exemplos/15-BuscaLargura/BuscaLargura.csproj",
     "saida": "exemplos/15-BuscaLargura/SaidaEsperada.txt",
     "origem": "Episódio BFS: grafo A–E, fila, distâncias e reconstrução de caminho mínimo; verificação contra Floyd–Warshall."
+  },
+  {
+    "numero": 16,
+    "nome": "BuscaProfundidade",
+    "titulo": "Busca em profundidade (DFS)",
+    "projeto": "exemplos/16-BuscaProfundidade/BuscaProfundidade.csproj",
+    "saida": "exemplos/16-BuscaProfundidade/SaidaEsperada.txt",
+    "origem": "Episódio DFS: grafo A–E, recursão, descoberta, finalização e árvore de pais; validação independente de alcance por Warshall."
   }
 ]

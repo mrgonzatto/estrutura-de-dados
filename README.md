@@ -42,6 +42,7 @@ Para abrir no Visual Studio, selecione um projeto de exemplo como projeto de ini
 | 13 | [Introdução a grafos](exemplos/13-Grafos/README.md) |
 | 14 | [Representação de grafos](exemplos/14-RepresentacaoGrafos/README.md) |
 | 15 | [Busca em largura (BFS)](exemplos/15-BuscaLargura/README.md) |
+| 16 | [Busca em profundidade (DFS)](exemplos/16-BuscaProfundidade/README.md) |
 
 ## Conferir todos os exemplos
 
@@ -69,7 +70,7 @@ Não há imagens, vídeos ou arquivos de publicação nesta solução; o foco é
 
 ## Próximos episódios
 
-DFS, busca e ordenação serão adicionados conforme forem produzidos e validados. Esses algoritmos ainda não fazem parte do catálogo.
+Busca e ordenação serão adicionadas conforme forem produzidos e validados. Esses algoritmos ainda não fazem parte do catálogo.
 
 ## Acompanhe
 

@@ -1,0 +1,6 @@
+Busca em profundidade (DFS), partindo de A
+Descoberta: A -> B -> C -> D -> E
+Finalização: E -> D -> C -> B -> A
+Caminho da DFS de A até E: A -> B -> C -> D -> E
+Arestas no caminho da DFS: 4
+DFS não garante o caminho com menos arestas.
