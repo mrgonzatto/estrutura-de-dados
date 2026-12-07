@@ -1,0 +1,11 @@
+Selection Sort: escolha do menor
+Inicial: 5, 1, 4, 2, 3
+Após a passagem 1: 1, 5, 4, 2, 3
+Após a passagem 2: 1, 2, 4, 5, 3
+Após a passagem 3: 1, 2, 3, 5, 4
+Após a passagem 4: 1, 2, 3, 4, 5
+Comparações: 10
+Trocas: 4
+Passagens: 4
+Já ordenado: 10 comparações; 0 trocas.
+Esta versão não é estável: [2A, 2B, 1] pode virar [1, 2B, 2A].

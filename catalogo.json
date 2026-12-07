@@ -126,5 +126,45 @@
     "projeto": "exemplos/16-BuscaProfundidade/BuscaProfundidade.csproj",
     "saida": "exemplos/16-BuscaProfundidade/SaidaEsperada.txt",
     "origem": "Episódio DFS: grafo A–E, recursão, descoberta, finalização e árvore de pais; validação independente de alcance por Warshall."
+  },
+  {
+    "numero": 17,
+    "nome": "Buscas",
+    "titulo": "Busca linear e binária",
+    "projeto": "exemplos/17-Buscas/Buscas.csproj",
+    "saida": "exemplos/17-Buscas/SaidaEsperada.txt",
+    "origem": "Episódio de buscas em arrays: linear e binária iterativas, traços de consultas e validação contra Array.IndexOf em tamanhos 0 a 64."
+  },
+  {
+    "numero": 18,
+    "nome": "BubbleSort",
+    "titulo": "Bubble Sort",
+    "projeto": "exemplos/18-BubbleSort/BubbleSort.csproj",
+    "saida": "exemplos/18-BubbleSort/SaidaEsperada.txt",
+    "origem": "Episódio Bubble Sort: trocas de vizinhos, limite decrescente e parada antecipada; validação exaustiva de 3.280 arrays contra Array.Sort."
+  },
+  {
+    "numero": 19,
+    "nome": "SelectionSort",
+    "titulo": "Selection Sort",
+    "projeto": "exemplos/19-SelectionSort/SelectionSort.csproj",
+    "saida": "exemplos/19-SelectionSort/SaidaEsperada.txt",
+    "origem": "Episódio Selection Sort: seleção do menor, prefixo ordenado e instabilidade; validação exaustiva de 3.280 arrays contra Array.Sort."
+  },
+  {
+    "numero": 20,
+    "nome": "InsertionSort",
+    "titulo": "Insertion Sort",
+    "projeto": "exemplos/20-InsertionSort/InsertionSort.csproj",
+    "saida": "exemplos/20-InsertionSort/SaidaEsperada.txt",
+    "origem": "Episódio Insertion Sort: chave, deslocamentos, prefixo ordenado e estabilidade; validação exaustiva de 3.280 arrays contra Array.Sort."
+  },
+  {
+    "numero": 21,
+    "nome": "MergeSort",
+    "titulo": "Merge Sort",
+    "projeto": "exemplos/21-MergeSort/MergeSort.csproj",
+    "saida": "exemplos/21-MergeSort/SaidaEsperada.txt",
+    "origem": "Episódio Merge Sort: divisão e intercalação estável com buffer reutilizado; validação exaustiva de 3.280 arrays e objetos identificados."
   }
 ]

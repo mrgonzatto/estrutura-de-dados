@@ -1,0 +1,10 @@
+Merge Sort: dividir e intercalar
+Inicial: 5, 1, 4, 2, 3
+Intercalação [0, 2): 1, 5
+Intercalação [3, 5): 2, 3
+Intercalação [2, 5): 2, 3, 4
+Intercalação [0, 5): 1, 2, 3, 4, 5
+Final: 1, 2, 3, 4, 5
+Comparações entre valores: 8
+Intercalações: 4
+Estável: empate escolhe a metade esquerda.

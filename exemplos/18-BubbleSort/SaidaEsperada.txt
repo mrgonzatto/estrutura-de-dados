@@ -1,0 +1,10 @@
+Bubble Sort com parada antecipada
+Inicial: 5, 1, 4, 2, 3
+Após a passagem 1: 1, 4, 2, 3, 5
+Após a passagem 2: 1, 2, 3, 4, 5
+Após a passagem 3: 1, 2, 3, 4, 5
+Final: 1, 2, 3, 4, 5
+Comparações: 9
+Trocas: 6
+Passagens: 3
+Já ordenado: 4 comparações; 0 trocas; 1 passagem.

@@ -1,0 +1,11 @@
+Insertion Sort: inserção no prefixo ordenado
+Inicial: 5, 1, 4, 2, 3
+Após a passagem 1: 1, 5, 4, 2, 3
+Após a passagem 2: 1, 4, 5, 2, 3
+Após a passagem 3: 1, 2, 4, 5, 3
+Após a passagem 4: 1, 2, 3, 4, 5
+Comparações entre valores: 9
+Deslocamentos: 6
+Inserções: 4
+Já ordenado: 4 comparações; 0 deslocamentos; 4 inserções.
+Esta versão é estável: iguais não são deslocados entre si.

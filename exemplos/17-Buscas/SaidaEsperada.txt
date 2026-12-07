@@ -1,0 +1,8 @@
+Busca linear e binária
+Dados ordenados: 4, 9, 15, 23, 31, 42, 56
+Alvo: 42
+Linear: índice 5; posições consultadas: 6
+Valores consultados: 4 -> 9 -> 15 -> 23 -> 31 -> 42
+Binária: índice 5; posições consultadas: 2
+Valores consultados: 23 -> 42
+Alvo 30 ausente: linear=-1; binária=-1
