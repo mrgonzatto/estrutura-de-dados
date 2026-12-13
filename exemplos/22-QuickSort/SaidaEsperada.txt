@@ -1,0 +1,11 @@
+Quick Sort: Lomuto com pivô final
+Inicial: 5, 1, 4, 2, 3
+Partição [0, 4], pivô 3 no índice 2: 1, 2, 3, 5, 4
+Partição [0, 1], pivô 2 no índice 1: 1, 2, 3, 5, 4
+Partição [3, 4], pivô 4 no índice 3: 1, 2, 3, 4, 5
+Final: 1, 2, 3, 4, 5
+Comparações entre valores: 6
+Trocas efetivas: 4
+Partições: 3
+Já ordenado: 10 comparações; 4 partições.
+Esta versão não é estável: [2A, 2B, 1] pode virar [1, 2B, 2A].

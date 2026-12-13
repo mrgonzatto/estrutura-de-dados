@@ -166,5 +166,21 @@
     "projeto": "exemplos/21-MergeSort/MergeSort.csproj",
     "saida": "exemplos/21-MergeSort/SaidaEsperada.txt",
     "origem": "Episódio Merge Sort: divisão e intercalação estável com buffer reutilizado; validação exaustiva de 3.280 arrays e objetos identificados."
+  },
+  {
+    "numero": 22,
+    "nome": "QuickSort",
+    "titulo": "Quick Sort",
+    "projeto": "exemplos/22-QuickSort/QuickSort.csproj",
+    "saida": "exemplos/22-QuickSort/SaidaEsperada.txt",
+    "origem": "Episódio Quick Sort: Lomuto, pivô final, partições e instabilidade; validação exaustiva de 3.280 arrays e objetos identificados."
+  },
+  {
+    "numero": 23,
+    "nome": "HeapSort",
+    "titulo": "Heap Sort",
+    "projeto": "exemplos/23-HeapSort/HeapSort.csproj",
+    "saida": "exemplos/23-HeapSort/SaidaEsperada.txt",
+    "origem": "Episódio Heap Sort: construção bottom-up, extrações e restauração iterativa; validação exaustiva de 3.280 arrays e objetos identificados."
   }
 ]

@@ -48,6 +48,8 @@ Para abrir no Visual Studio, selecione um projeto de exemplo como projeto de ini
 | 19 | [Selection Sort](exemplos/19-SelectionSort/README.md) |
 | 20 | [Insertion Sort](exemplos/20-InsertionSort/README.md) |
 | 21 | [Merge Sort](exemplos/21-MergeSort/README.md) |
+| 22 | [Quick Sort](exemplos/22-QuickSort/README.md) |
+| 23 | [Heap Sort](exemplos/23-HeapSort/README.md) |
 
 ## Conferir todos os exemplos
 
@@ -73,9 +75,11 @@ O workflow em `.github/workflows/validar.yml` compila e valida em Windows e Linu
 
 Não há imagens, vídeos ou arquivos de publicação nesta solução; o foco é o código executável que acompanha a série.
 
-## Próximos episódios
+## Sequência de ordenação concluída
 
-Os próximos algoritmos de ordenação serão adicionados conforme forem produzidos e validados. Esses algoritmos ainda não fazem parte do catálogo.
+Bubble Sort, Selection Sort, Insertion Sort, Merge Sort, Quick Sort e Heap Sort estão implementados e validados. O catálogo reúne 23 exemplos executáveis da série inteira.
+
+Consulte o [comparativo das versões implementadas](docs/ComparativoOrdenacao.md), com tempo no pior caso, memória auxiliar, estabilidade e roteiro de prática.
 
 ## Acompanhe
 
